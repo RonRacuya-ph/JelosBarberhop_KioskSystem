@@ -1,0 +1,141 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\magajocca\\source\\repos\\JelosBarbershopSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD742B7B-8281-44F9-8BC1-68E6ECAE7B8E}|JelosBarbershopSystem.csproj|c:\\users\\magajocca\\source\\repos\\jelosbarbershopsystem\\frmkiosk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD742B7B-8281-44F9-8BC1-68E6ECAE7B8E}|JelosBarbershopSystem.csproj|solutionrelative:frmkiosk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD742B7B-8281-44F9-8BC1-68E6ECAE7B8E}|JelosBarbershopSystem.csproj|C:\\Users\\magajocca\\source\\repos\\JelosBarbershopSystem\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD742B7B-8281-44F9-8BC1-68E6ECAE7B8E}|JelosBarbershopSystem.csproj|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD742B7B-8281-44F9-8BC1-68E6ECAE7B8E}|JelosBarbershopSystem.csproj|C:\\Users\\magajocca\\source\\repos\\JelosBarbershopSystem\\frmAdmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD742B7B-8281-44F9-8BC1-68E6ECAE7B8E}|JelosBarbershopSystem.csproj|solutionrelative:frmAdmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD742B7B-8281-44F9-8BC1-68E6ECAE7B8E}|JelosBarbershopSystem.csproj|C:\\Users\\magajocca\\source\\repos\\JelosBarbershopSystem\\ucSettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD742B7B-8281-44F9-8BC1-68E6ECAE7B8E}|JelosBarbershopSystem.csproj|solutionrelative:ucSettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD742B7B-8281-44F9-8BC1-68E6ECAE7B8E}|JelosBarbershopSystem.csproj|C:\\Users\\magajocca\\source\\repos\\JelosBarbershopSystem\\PicoButtonManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD742B7B-8281-44F9-8BC1-68E6ECAE7B8E}|JelosBarbershopSystem.csproj|solutionrelative:PicoButtonManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD742B7B-8281-44F9-8BC1-68E6ECAE7B8E}|JelosBarbershopSystem.csproj|C:\\Users\\magajocca\\source\\repos\\JelosBarbershopSystem\\frmQueueDisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD742B7B-8281-44F9-8BC1-68E6ECAE7B8E}|JelosBarbershopSystem.csproj|solutionrelative:frmQueueDisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD742B7B-8281-44F9-8BC1-68E6ECAE7B8E}|JelosBarbershopSystem.csproj|C:\\Users\\magajocca\\source\\repos\\JelosBarbershopSystem\\ucBarbers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD742B7B-8281-44F9-8BC1-68E6ECAE7B8E}|JelosBarbershopSystem.csproj|solutionrelative:ucBarbers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmKiosk.cs",
+              "DocumentMoniker": "C:\\Users\\magajocca\\source\\repos\\JelosBarbershopSystem\\frmKiosk.cs",
+              "RelativeDocumentMoniker": "frmKiosk.cs",
+              "ToolTip": "C:\\Users\\magajocca\\source\\repos\\JelosBarbershopSystem\\frmKiosk.cs*",
+              "RelativeToolTip": "frmKiosk.cs*",
+              "ViewState": "AgIAADUIAAAAAAAAAAAmwEkIAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T01:07:27.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\magajocca\\source\\repos\\JelosBarbershopSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\magajocca\\source\\repos\\JelosBarbershopSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAuwIYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T03:50:00.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmAdmin.cs",
+              "DocumentMoniker": "C:\\Users\\magajocca\\source\\repos\\JelosBarbershopSystem\\frmAdmin.cs",
+              "RelativeDocumentMoniker": "frmAdmin.cs",
+              "ToolTip": "C:\\Users\\magajocca\\source\\repos\\JelosBarbershopSystem\\frmAdmin.cs",
+              "RelativeToolTip": "frmAdmin.cs",
+              "ViewState": "AgIAAC4DAAAAAAAAAAAuwEMDAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T03:49:11.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ucSettings.cs",
+              "DocumentMoniker": "C:\\Users\\magajocca\\source\\repos\\JelosBarbershopSystem\\ucSettings.cs",
+              "RelativeDocumentMoniker": "ucSettings.cs",
+              "ToolTip": "C:\\Users\\magajocca\\source\\repos\\JelosBarbershopSystem\\ucSettings.cs",
+              "RelativeToolTip": "ucSettings.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAwwKgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T00:56:50.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PicoButtonManager.cs",
+              "DocumentMoniker": "C:\\Users\\magajocca\\source\\repos\\JelosBarbershopSystem\\PicoButtonManager.cs",
+              "RelativeDocumentMoniker": "PicoButtonManager.cs",
+              "ToolTip": "C:\\Users\\magajocca\\source\\repos\\JelosBarbershopSystem\\PicoButtonManager.cs",
+              "RelativeToolTip": "PicoButtonManager.cs",
+              "ViewState": "AgIAACoBAAAAAAAAAAAuwD8BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T00:56:11.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmQueueDisplay.cs",
+              "DocumentMoniker": "C:\\Users\\magajocca\\source\\repos\\JelosBarbershopSystem\\frmQueueDisplay.cs",
+              "RelativeDocumentMoniker": "frmQueueDisplay.cs",
+              "ToolTip": "C:\\Users\\magajocca\\source\\repos\\JelosBarbershopSystem\\frmQueueDisplay.cs",
+              "RelativeToolTip": "frmQueueDisplay.cs",
+              "ViewState": "AgIAAPQDAAAAAAAAAAAcwAUEAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T00:04:15.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ucBarbers.cs",
+              "DocumentMoniker": "C:\\Users\\magajocca\\source\\repos\\JelosBarbershopSystem\\ucBarbers.cs",
+              "RelativeDocumentMoniker": "ucBarbers.cs",
+              "ToolTip": "C:\\Users\\magajocca\\source\\repos\\JelosBarbershopSystem\\ucBarbers.cs",
+              "RelativeToolTip": "ucBarbers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAO0BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T23:30:06.273Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
